@@ -1,0 +1,6 @@
+[submodule "zippick-backend"]
+	path = zippick-backend
+	url = https://github.com/zippick/zippick-backend.git
+[submodule "zippick-frontend"]
+	path = zippick-frontend
+	url = https://github.com/zippick/zippick-frontend.git
